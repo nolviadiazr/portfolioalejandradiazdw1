@@ -1,0 +1,186 @@
+.fondoinicial {
+    background-image: url(../img/fondo.png);
+
+    background-size: cover;
+
+    height: fit-content;
+
+    background-position: center;
+
+}
+
+.font_change {
+    font-family: url();
+}
+
+.chilanka-regular {
+    font-family: "Chilanka", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.title {
+    font-weight: 800;
+    font-style: normal;
+    font-size: 200px;
+    padding-top: 100px;
+    margin-bottom: 10px;
+    line-height: 1;
+    color: rgb(28, 84, 28);
+}
+
+.subtitle {
+    font-weight: 600;
+    font-style: normal;
+    font-size: 30px;
+    padding-bottom: 100px;
+    line-height: 1.2;
+    color: rgb(28, 84, 28);
+}
+
+.subtitle_2{
+    font-weight: 600;
+    font-style: normal;
+    font-size: 50px;
+    padding-top: 100px;
+    line-height: 1.2;
+    color: rgb(28, 84, 28);
+}
+
+.mynerve-regular {
+    font-family: "Mynerve", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.margarine-regular {
+  font-family: "Margarine", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+p {
+    font-size: 20px;
+}
+
+.image-container {
+  text-align: right; 
+  position: relative;
+  height: 100%; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.custom-img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  margin-right: 80px;
+}
+
+.main-bg{
+    background-color: #ceede0;
+}
+
+#education{
+    margin: 80px ;
+    padding: 60px   ;
+}
+
+.hr-grueso{
+    height: 5px;
+    background-color: darkolivegreen;
+    border: none;
+}
+
+.borde-text{
+    border: 3px solid darkolivegreen;
+    border-radius: 10px;
+}
+
+.padding-img{
+    padding: 10px;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+  color: #1a1a1a;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#about {
+  background-color: #fdfcfb;
+  padding: 80px 0;
+}
+
+#about .text-content {
+  flex: 1 1 50%;
+}
+
+#about h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+#about p {
+  font-size: 1rem;
+  color: #444;
+}
+
+#about .image-container {
+  flex: 1 1 40%;
+  text-align: center;
+}
+
+#about .custom-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+#education {
+  background-color: #ffffff;
+  padding: 80px 0;
+  border-top: 4px solid #e6e6e6;
+}
+
+#education h2 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: rgb(28, 84, 28);
+  margin-bottom: 25px;
+}
+
+#education p {
+  font-size: 1rem;
+}
+
+.icon_color{
+    color: white;
+    font-size: 25px;
+}
+
+.icono_blanco{
+    width: 20px;
+    height: 30px;
+}
